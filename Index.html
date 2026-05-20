@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Gustavo Eduardo Lechacovski</title>
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="crt-overlay"></div>
+
+    <div class="spaceship">
+        <pre>
+  Bem vindo!
+        </pre>
+    </div>
+
+    <div class="audio-controls">
+        <button onclick="changeVolume(-0.1)">[ VOL - ]</button>
+        <button id="muteBtn" onclick="toggleMute()">[ MUTE ]</button>
+        <button onclick="changeVolume(0.1)">[ VOL + ]</button>
+        <audio id="bgMusic" loop>
+            <source src="musica.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <main class="terminal-container floating">
+        <header>
+            <div class="hello-world">
+                <span id="typewriter"></span><span class="cursor">_</span>
+            </div>
+            
+            <div class="stickman-container">
+                <div class="speech-bubble">
+                    Bem-vindo ao site do Gustavo Eduardo Lechacovski! Aqui estão alguns de seus projetos c:
+                </div>
+                <pre class="stickman">
+        O
+       /|\
+       / \
+     -------
+                </pre>
+            </div>
+
+            <h1 class="name glitch-text">Gustavo E. Lechacovski</h1>
+        </header>
+
+        <section class="projects-section">
+            <h2>> \MEUS_PROJETOS\</h2>
+            <div class="grid-projetos">
+                <a href="https://geltechmars.github.io/bankjlogin/" target="_blank" rel="noopener noreferrer" class="card-projeto">
+                    <h3>💾 [ Projeto 1 ]</h3>
+                    <p>Descrição do sistema... Clique para executar.</p>
+                </a>
+                <a href="#" class="card-projeto">
+                    <h3>📟 [ Projeto 2 ]</h3>
+                    <p>Processamento de dados... Status: Online c:</p>
+                </a>
+                <a href="#" class="card-projeto">
+                    <h3>🕹️ [ Projeto 3 ]</h3>
+                    <p>Interface experimental v1.0</p>
+                </a>
+            </div>
+        </section>
+
+        <footer>
+            <p>Pressione F11 para Tela Cheia | 2026 c:</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

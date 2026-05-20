@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #050505;
+    color: #4af626;
+    font-family: 'VT323', monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    overflow: hidden;
+}
+
+/* --- Nave Espacial --- */
+.spaceship {
+    position: fixed;
+    left: 5%;
+    top: 20%;
+    font-size: 1.2rem;
+    color: #4af626;
+    text-shadow: 0 0 10px #4af626;
+    animation: alienFloat 6s ease-in-out infinite;
+    z-index: 1;
+}
+
+@keyframes alienFloat {
+    0%, 100% { transform: translateY(0) rotate(5deg); }
+    50% { transform: translateY(100px) rotate(-5deg); }
+}
+
+/* --- Controles de Áudio --- */
+.audio-controls {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    display: flex;
+    gap: 10px;
+    z-index: 100;
+}
+
+.audio-controls button {
+    background: none;
+    border: 1px solid #4af626;
+    color: #4af626;
+    font-family: 'VT323', monospace;
+    padding: 5px 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.audio-controls button:hover {
+    background: #4af626;
+    color: #000;
+}
+
+/* --- Stickman e Balão --- */
+.stickman-container {
+    margin: 20px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.speech-bubble {
+    border: 2px solid #4af626;
+    padding: 10px;
+    border-radius: 15px;
+    margin-bottom: 10px;
+    max-width: 300px;
+    font-size: 1.2rem;
+    position: relative;
+    background: rgba(0, 0, 0, 0.8);
+}
+
+.speech-bubble::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    border-width: 10px 10px 0;
+    border-style: solid;
+    border-color: #4af626 transparent;
+    transform: translateX(-50%);
+}
+
+.stickman {
+    font-size: 1.5rem;
+    line-height: 1.2;
+}
+
+/* --- Resto da Estrutura --- */
+.crt-overlay {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.1) 50%);
+    background-size: 100% 3px;
+    z-index: 10;
+    pointer-events: none;
+}
+
+.terminal-container {
+    width: 100%;
+    max-width: 800px;
+    background-color: rgba(10, 10, 10, 0.9);
+    border: 2px solid #4af626;
+    padding: 30px;
+    box-shadow: 0 0 20px rgba(74, 246, 38, 0.1);
+    z-index: 5;
+}
+
+.floating { animation: float 4s ease-in-out infinite; }
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+
+.hello-world { font-size: 2.5rem; text-shadow: 0 0 8px #4af626; }
+
+.card-projeto {
+    display: block;
+    text-decoration: none;
+    color: #4af626;
+    border: 1px solid rgba(74, 246, 38, 0.3);
+    padding: 15px;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.card-projeto:hover {
+    background: #4af626;
+    color: #000;
+    transform: scale(1.02);
+}
+
+.cursor { animation: blink 0.8s step-end infinite; }
+@keyframes blink { 50% { opacity: 0; } }
